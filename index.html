@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atul Lokhande — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Atul Lokhande, final-year Computer Engineering student at RIT Rajaramnagar."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation Bar -->
+  <header class="header" id="top">
+    <div class="container nav-wrapper">
+      <a href="#top" class="logo">Atul Lokhande</a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-btn"
+        id="menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        &#9776;
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobile-menu" hidden aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Open to Engineering Analyst &amp; Software Developer Roles</span>
+          <h1>Hi, I'm Atul Lokhande</h1>
+          <p class="lead">
+            Final-year Computer Engineering student at <strong>Rajarambapu Institute of Technology, Rajaramnagar</strong> with hands-on experience in software development.
+          </p>
+          <p class="summary">
+            I have a strong foundation in Frontend Development, Data Structures &amp; Algorithms, C, C++, Database Management Systems, and Node.js. Seeking an Engineering Analyst role to contribute to scalable software solutions and grow as a software developer.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <button type="button" class="btn btn-outline" id="print-btn">Print / Save PDF</button>
+          </div>
+
+          <div class="quick-links">
+            <a href="mailto:atullokhande183@gmail.com">atullokhande183@gmail.com</a>
+            <span>&bull;</span>
+            <a href="tel:+919699769021">+91 9699769021</a>
+        
+            <span>&bull;</span>
+            <a href="https://github.com/atul8660" class="placeholder-link" data-label="GitHub">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Simple Profile Card -->
+        <aside class="profile-card">
+          <!-- Tip: To use your own photo, save it as profile.jpg and replace this div with <img src="profile.jpg" alt="Atul Lokhande" class="profile-photo"> -->
+          <div class="avatar-circle" aria-hidden="true">AL</div>
+          <h2>Atul Lokhande</h2>
+          <p class="card-role">B.Tech Computer Engineering (2023 – 2027)</p>
+          <hr />
+          <ul class="info-list">
+            <li><strong>College:</strong> RIT, Rajaramnagar</li>
+            <li><strong>CPI:</strong> 8.36 / 10</li>
+            <li><strong>Location:</strong> Ishwarpur, Maharashtra, India</li>
+            <li><strong>Club:</strong> Adroit Technical Club</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-light" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">Core technologies and computer science concepts I work with.</p>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Programming Languages</h3>
+            <div class="tags">
+              <span class="tag">C++</span>
+              <span class="tag">C</span>
+              <span class="tag">SQL</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Frontend Technologies</h3>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">React.js</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Backend &amp; Databases</h3>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">MySQL</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Core CS Concepts</h3>
+            <div class="tags">
+              <span class="tag">Data Structures</span>
+              <span class="tag">Algorithms</span>
+              <span class="tag">Object-Oriented Programming</span>
+              <span class="tag">DBMS</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Tools &amp; Platforms</h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Academic and personal projects demonstrating full-stack development, API integration, and SQL analysis.</p>
+
+        <!-- Simple Category Filter Buttons -->
+        <div class="filter-buttons" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">MERN Stack</button>
+          <button type="button" class="filter-btn" data-filter="frontend">React.js</button>
+          <button type="button" class="filter-btn" data-filter="sql">SQL</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card" data-category="fullstack">
+            <span class="project-type">MERN Stack Web Application</span>
+            <h3>Mahadwar Mahila Gruhudyog</h3>
+            <ul class="bullet-list">
+              <li>Developed a full-stack web application using MongoDB, Express.js, React.js, and Node.js.</li>
+              <li>Built RESTful APIs and implemented CRUD operations for product management.</li>
+              <li>Designed responsive frontend for showcasing products and handling customer inquiries.</li>
+              <li>Integrated MongoDB for efficient data storage and retrieval.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">MongoDB</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">React.js</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <div class="project-links">
+              <!-- Replace "#" with your GitHub repo link -->
+              <a href="#" class="btn btn-sm btn-outline placeholder-link" data-label="Mahadwar Mahila Gruhudyog GitHub">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-category="frontend">
+            <span class="project-type">Movie Discovery Platform</span>
+            <h3>MovieDiscovery</h3>
+            <ul class="bullet-list">
+              <li>Built a movie discovery platform using React.js with a clean, responsive UI.</li>
+              <li>Integrated the TMDB API to fetch and display movie details and search results.</li>
+              <li>Implemented client-side filtering and sorting for improved content discovery.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">React.js</span>
+              <span class="tag">TMDB API</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+            <div class="project-links">
+              <!-- Replace "#" with your GitHub and Live Demo links -->
+              <a href="#" class="btn btn-sm btn-outline placeholder-link" data-label="MovieDiscovery GitHub">GitHub</a>
+              <a href="#" class="btn btn-sm btn-primary placeholder-link" data-label="MovieDiscovery Live Demo">Live Demo</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-category="sql">
+            <span class="project-type">Database Analysis using SQL</span>
+            <h3>SQL Project</h3>
+            <ul class="bullet-list">
+              <li>Designed and implemented relational database tables using SQL.</li>
+              <li>Wrote queries for data retrieval, filtering, joins, and aggregation.</li>
+              <li>Performed data analysis using SQL functions and structured datasets.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">SQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Data Analysis</span>
+            </div>
+            <div class="project-links">
+              <!-- Replace "#" with your GitHub and Report links -->
+              <a href="#" class="btn btn-sm btn-outline placeholder-link" data-label="SQL Project GitHub">GitHub</a>
+              <a href="#" class="btn btn-sm btn-primary placeholder-link" data-label="SQL Project Report">Report</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Position of Responsibility Section -->
+    <section class="section section-light" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience &amp; Responsibility</h2>
+        <p class="section-subtitle">Workshops, technical clubs, and collaborative learning.</p>
+
+        <div class="stack-list">
+          <article class="card">
+            <div class="card-header">
+              <div>
+                <span class="project-type">Position of Responsibility</span>
+                <h3>Member – Adroit Technical Club</h3>
+                <p class="org">Rajarambapu Institute of Technology (RIT)</p>
+              </div>
+              <span class="date-badge">2026 – Present</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Participating in solving real-time technical and development-based problems.</li>
+              <li>Collaborating with team members on practical implementation tasks.</li>
+              <li>Actively contributing to discussions on software development and system design.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <div>
+                <span class="project-type">Workshop Trainee</span>
+                <h3>AI Tools &amp; Prompt Engineering Workshop Trainee</h3>
+                <p class="org">Growth School</p>
+              </div>
+              <span class="date-badge">2026</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Learned practical applications of AI tools including generative AI platforms.</li>
+              <li>Gained hands-on experience in prompt engineering techniques for optimizing AI outputs.</li>
+              <li>Explored real-world use cases of AI in productivity, automation, and content creation.</li>
+              <li>Developed structured prompts for problem-solving and workflow enhancement.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <article class="card edu-card">
+          <div>
+            <h3>Rajarambapu Institute of Technology, Rajaramnagar</h3>
+            <p class="org">B.Tech in Computer Engineering</p>
+            <p class="summary">2023 – 2027</p>
+          </div>
+          <div class="cgpa-box">
+            <span class="cgpa-number">8.36 / 10</span>
+            <span class="cgpa-label">CPI</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-light" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Feel free to reach out for internships, Engineering Analyst roles, or collaborations.</p>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Contact Details</h3>
+            <ul class="contact-list">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:atullokhande183@gmail.com">atullokhande183@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="atullokhande183@gmail.com">Copy</button>
+              </li>
+              <li>
+                <strong>Phone:</strong>
+                <a href="tel:+919699769021">+91 9699769021</a>
+                <button type="button" class="copy-btn" data-copy="+91 9699769021">Copy</button>
+              </li>
+              <li>
+                <strong>Location:</strong>
+                <span>Ishwarpur, Maharashtra, India</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="card contact-form" id="contact-form">
+            <h3>Send a Message</h3>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Email</button>
+            <p class="form-note" id="form-note" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Atul Lokhande. All rights reserved.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Simple toast notification -->
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
